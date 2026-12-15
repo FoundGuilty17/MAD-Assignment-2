@@ -26,13 +26,9 @@ public class RestaurantActivity extends AppCompatActivity {
 
         databaseHelper = new DatabaseHelper(this);
 
-        Button saveMeal1 = findViewById(R.id.saveMeal1);
-        Button saveMeal2 = findViewById(R.id.saveMeal2);
-        Button saveMeal3 = findViewById(R.id.saveMeal3);
+        Button saveShopButton = findViewById(R.id.saveShopButton);
 
-        saveMeal1.setOnClickListener(v -> saveMeal("Nasi Lemak Biasa - RM3.50"));
-        saveMeal2.setOnClickListener(v -> saveMeal("Nasi Lemak Ayam - RM6.50"));
-        saveMeal3.setOnClickListener(v -> saveMeal("Nasi Lemak Special - RM8.00"));
+        saveShopButton.setOnClickListener(v -> saveShop());
 
         restaurantName = findViewById(R.id.restaurantName);
         reviewInput = findViewById(R.id.reviewInput);
@@ -77,15 +73,17 @@ public class RestaurantActivity extends AppCompatActivity {
 
     }
 
-    private void saveMeal(String mealName) {
+    private void saveShop() {
 
-        boolean success = databaseHelper.addMeal(mealName);
+        String restaurantName = getIntent().getStringExtra("RESTAURANT_NAME");
+
+        boolean success = databaseHelper.addShop(restaurantName);
 
         if (success) {
-            Toast.makeText(this, "Meal saved successfully!",
+            Toast.makeText(this, "Restaurant saved successfully!",
                     Toast.LENGTH_SHORT).show();
         } else {
-            Toast.makeText(this, "Meal already saved!",
+            Toast.makeText(this, "Restaurant already saved!",
                     Toast.LENGTH_SHORT).show();
         }
     }

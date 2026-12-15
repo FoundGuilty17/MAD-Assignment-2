@@ -6,7 +6,6 @@ import android.graphics.Color;
 import android.view.View;
 import android.widget.EditText;
 import android.widget.TextView;
-import android.widget.Toast;
 import android.content.Intent;
 import android.Manifest;
 import android.content.pm.PackageManager;
@@ -233,47 +232,44 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-        findViewById(R.id.navJobs).setOnClickListener(v ->
-                Toast.makeText(this,
-                        "Student jobs coming soon!",
-                        Toast.LENGTH_SHORT).show()
-        );
+        findViewById(R.id.navJobs).setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, JobsActivity.class);
+            startActivity(intent);
+        });
 
-        findViewById(R.id.navProfile).setOnClickListener(v ->
-                Toast.makeText(this,
-                        "Profile coming soon!",
-                        Toast.LENGTH_SHORT).show()
-        );
+        findViewById(R.id.navProfile).setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, ProfileActivity.class);
+            startActivity(intent);
+        });
+    }
+
+    @Override
+    protected void onStart() {
+        super.onStart();
+        android.util.Log.d("MainActivity", "onStart: Activity is visible");
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        android.util.Log.d("MainActivity", "onResume: Activity is active");
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        android.util.Log.d("MainActivity", "onPause: Activity is losing focus");
+    }
+
+    @Override
+    protected void onStop() {
+        super.onStop();
+        android.util.Log.d("MainActivity", "onStop: Activity is no longer visible");
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        android.util.Log.d("MainActivity", "onDestroy: Activity is being destroyed");
     }
 }
-
-@Override
-protected void onStart() {
-    super.onStart();
-    android.util.Log.d("MainActivity", "onStart: Activity is visible");
-}
-
-@Override
-protected void onResume() {
-    super.onResume();
-    android.util.Log.d("MainActivity", "onResume: Activity is active");
-}
-
-@Override
-protected void onPause() {
-    super.onPause();
-    android.util.Log.d("MainActivity", "onPause: Activity is losing focus");
-}
-
-@Override
-protected void onStop() {
-    super.onStop();
-    android.util.Log.d("MainActivity", "onStop: Activity is no longer visible");
-}
-
-@Override
-protected void onDestroy() {
-    super.onDestroy();
-    android.util.Log.d("MainActivity", "onDestroy: Activity is being destroyed");
-}
-

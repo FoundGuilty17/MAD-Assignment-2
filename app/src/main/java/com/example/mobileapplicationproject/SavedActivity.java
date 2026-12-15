@@ -7,6 +7,7 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
 import android.content.Intent;
+import android.widget.Toast;
 
 public class SavedActivity extends AppCompatActivity {
 
@@ -29,20 +30,29 @@ public class SavedActivity extends AppCompatActivity {
             startActivity(intent);
             finish();
         });
+
+        findViewById(R.id.navSaved).setOnClickListener(v ->
+                Toast.makeText(this, "You're already on Saved!", Toast.LENGTH_SHORT).show()
+        );
+
+        findViewById(R.id.navJobs).setOnClickListener(v -> {
+            Intent intent = new Intent(SavedActivity.this, JobsActivity.class);
+            startActivity(intent);
+            finish();
+        });
+
+        findViewById(R.id.navProfile).setOnClickListener(v -> {
+            Intent intent = new Intent(SavedActivity.this, ProfileActivity.class);
+            startActivity(intent);
+            finish();
+        });
     }
 
-    @Override
-    protected void onResume() {
-        super.onResume();
-        displaySavedMeals();
-    }
-
-
-    private void displaySavedMeals() {
+    private void displaySavedShops() {
 
         savedMealsContainer.removeAllViews();
 
-        android.database.Cursor cursor = databaseHelper.getAllMeals();
+        android.database.Cursor cursor = databaseHelper.getAllShops();
 
         if (cursor.getCount() == 0) {
             emptyMessage.setVisibility(View.VISIBLE);
@@ -54,8 +64,8 @@ public class SavedActivity extends AppCompatActivity {
 
         while (cursor.moveToNext()) {
 
-            String meal = cursor.getString(
-                    cursor.getColumnIndexOrThrow("meal_name")
+            String shop = cursor.getString(
+                    cursor.getColumnIndexOrThrow("shop_name")
             );
 
             LinearLayout row = new LinearLayout(this);
@@ -64,12 +74,12 @@ public class SavedActivity extends AppCompatActivity {
             row.setGravity(android.view.Gravity.CENTER_VERTICAL);
             row.setBackgroundColor(android.graphics.Color.rgb(245, 245, 245));
 
-            TextView mealName = new TextView(this);
-            mealName.setText(meal);
-            mealName.setTextSize(14);
-            mealName.setTextColor(android.graphics.Color.rgb(34, 34, 34));
+            TextView shopName = new TextView(this);
+            shopName.setText(shop);
+            shopName.setTextSize(14);
+            shopName.setTextColor(android.graphics.Color.rgb(34, 34, 34));
 
-            mealName.setLayoutParams(new LinearLayout.LayoutParams(
+            shopName.setLayoutParams(new LinearLayout.LayoutParams(
                     0,
                     LinearLayout.LayoutParams.WRAP_CONTENT,
                     1
@@ -80,11 +90,11 @@ public class SavedActivity extends AppCompatActivity {
             removeButton.setTextSize(11);
 
             removeButton.setOnClickListener(v -> {
-                databaseHelper.deleteMeal(meal);
-                displaySavedMeals();
+                databaseHelper.deleteShop(shop);
+                displaySavedShops();
             });
 
-            row.addView(mealName);
+            row.addView(shopName);
             row.addView(removeButton);
 
             LinearLayout.LayoutParams params =
@@ -113,6 +123,7 @@ public class SavedActivity extends AppCompatActivity {
     protected void onResume() {
         super.onResume();
         android.util.Log.d("SavedActivity", "onResume: Activity is active");
+        displaySavedShops();
     }
 
     @Override
