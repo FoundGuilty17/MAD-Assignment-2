@@ -1,18 +1,17 @@
-
 # DetectDines
 
-DetectDines is a student-focused Android application designed to help students discover affordable food and find part-time job opportunities.
+DetectDines is a student-focused Android application developed to help students discover affordable food options and explore part-time job opportunities.
 
 ## Features
 
-- **Discover Food:** Browse affordable restaurants and food options.
+- **Discover Food:** Browse restaurants and affordable food options.
 - **Search:** Search for restaurants by name.
-- **Categories:** Filter restaurants by food category.
-- **Restaurant Details:** View restaurant information and available meals.
-- **Saved Meals:** Save favourite meals using SQLite and remove them when no longer needed.
-- **Find Nearby Food:** Use Android Location Services to discover nearby restaurants.
-- **Part-Time Jobs:** Help students discover part-time job opportunities.
-- **Job Posting:** Allow restaurant owners and vendors to post part-time job opportunities for students.
+- **Categories:** Filter restaurants based on food categories.
+- **Restaurant Details:** View restaurant information, menus and available meals.
+- **Saved Restaurants:** Save favourite restaurants and remove them when they are no longer needed.
+- **Restaurant Reviews:** Submit, edit and delete reviews with star ratings.
+- **Find Nearby Food:** Use Android Location Services to access the device's location and open a map application to find nearby food options.
+- **Part-Time Jobs:** Browse sample part-time job opportunities suitable for students.
 
 ## Technologies Used
 
@@ -32,19 +31,21 @@ DetectDines is a student-focused Android application designed to help students d
 
 ## How to Run
 
-1. Clone or download this repository.
+1. Clone or download this repository from GitHub.
 2. Open Android Studio.
-3. Select Open and choose the DetectDines project folder.
-4. Allow Gradle to sync.
+3. Select **Open** and choose the DetectDines project folder.
+4. Allow Gradle to sync and download the required dependencies.
 5. Connect an Android device or start an emulator.
-6. Click Run to launch the application.
+6. Click **Run** to build and launch the application.
 
 ## Location Permission
 
-The application requires location permission to use the Find Nearby Food feature.
+The application requires location permission to use the **Find Nearby Food** feature.
 
-Allow location access when prompted and ensure your device's GPS is enabled.
+When prompted, allow location access and make sure the device's location service is enabled.
 
-## Developer
+## APK
 
-Developed as part of an undergraduate Computer Science assignment.
+A generated debug APK is provided separately as part of the assignment submission.
+
+**APK filename:** `DetectDines.apk`
