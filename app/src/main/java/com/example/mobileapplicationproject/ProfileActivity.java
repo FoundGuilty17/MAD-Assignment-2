@@ -43,7 +43,5 @@ public class ProfileActivity extends AppCompatActivity {
         findViewById(R.id.navProfile).setOnClickListener(v ->
                 Toast.makeText(this, "You're already on Profile!", Toast.LENGTH_SHORT).show()
         );
-
-
     }
 }

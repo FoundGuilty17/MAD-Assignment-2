@@ -109,6 +109,40 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Budget"
+            android:textColor="#222222"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/budgetAll"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:text="All"
+                android:backgroundTint="#444444"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/budgetUnder10"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:layout_marginStart="8dp"
+                android:text="Under RM10"
+                android:backgroundTint="#EEEEEE"
+                android:textColor="#333333" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
             android:layout_marginTop="25dp"
             android:text="Affordable Food"
             android:textColor="#222222"
@@ -136,7 +170,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
-                android:text="Malaysian Food • RM3.50 - RM8.00"
+                android:text="Malaysian Food • RM3.50 - RM12.00"
                 android:textColor="#666666"
                 android:textSize="13sp" />
 
@@ -185,6 +219,7 @@
 
         </LinearLayout>
 
+
         <LinearLayout
             android:id="@+id/exploreRestaurant3"
             android:layout_width="match_parent"
@@ -219,6 +254,53 @@
                 android:textSize="13sp" />
 
         </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/exploreRestaurant4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#F5F5F5"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Teh Tarik Stop"
+                android:textColor="#222222"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Drinks &amp; Refreshments • RM2.00 - RM5.00"
+                android:textColor="#666666"
+                android:textSize="13sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="★ 4.7  |  Budget drinks"
+                android:textColor="#444444"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/noRestaurantsMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:padding="20dp"
+            android:gravity="center"
+            android:text="No restaurants found in this category yet."
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:visibility="gone" />
 
     </LinearLayout>
 

@@ -149,25 +149,14 @@
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
-            <TextView
+            <LinearLayout
+                android:id="@+id/reviewsContainer"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:background="#F5F5F5"
-                android:padding="12dp"
-                android:text="★ 5.0&#10;Good food and affordable prices!"
-                android:textColor="#444444"
-                android:textSize="13sp" />
+                android:orientation="vertical">
 
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:background="#F5F5F5"
-                android:padding="12dp"
-                android:text="★ 5.0&#10;Good food and affordable prices!"
-                android:textColor="#444444"
-                android:textSize="13sp" />
+            </LinearLayout>
 
             <TextView
                 android:layout_width="wrap_content"
@@ -177,6 +166,18 @@
                 android:textColor="#222222"
                 android:textSize="16sp"
                 android:textStyle="bold" />
+
+            <RatingBar
+                android:id="@+id/reviewRatingBar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:numStars="5"
+                android:stepSize="1"
+                android:rating="5"
+                android:isIndicator="false"
+                android:progressTint="#FFC107"
+                android:secondaryProgressTint="#FFE082" />
 
             <EditText
                 android:id="@+id/reviewInput"
