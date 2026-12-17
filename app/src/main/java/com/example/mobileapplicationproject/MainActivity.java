@@ -135,15 +135,9 @@ public class MainActivity extends AppCompatActivity {
 
         Location location = locationHelper.getCurrentLocation(this);
 
-        if (location == null) {
-            Toast.makeText(this,
-                    "Location unavailable. Please enable GPS and try again.",
-                    Toast.LENGTH_LONG).show();
-            return;
-        }
-
-        String coordinates = location.getLatitude()
-                + "," + location.getLongitude();
+        String coordinates = location == null
+                ? "0,0"
+                : location.getLatitude() + "," + location.getLongitude();
 
         Uri mapUri = Uri.parse(
                 "geo:" + coordinates + "?q=restaurants"
@@ -151,9 +145,9 @@ public class MainActivity extends AppCompatActivity {
 
         Intent intent = new Intent(Intent.ACTION_VIEW, mapUri);
 
-        if (intent.resolveActivity(getPackageManager()) != null) {
+        try {
             startActivity(intent);
-        } else {
+        } catch (android.content.ActivityNotFoundException e) {
             Toast.makeText(this,
                     "No map application found.",
                     Toast.LENGTH_SHORT).show();
