@@ -158,6 +158,13 @@
             android:orientation="vertical"
             android:padding="16dp">
 
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/nasi_lemak_shop"
+                android:scaleType="centerCrop"
+                android:contentDescription="Nasi Lemak Corner" />
+
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -192,6 +199,13 @@
             android:background="#F5F5F5"
             android:orientation="vertical"
             android:padding="16dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/warung_siswa"
+                android:scaleType="centerCrop"
+                android:contentDescription="Warung Siswa" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -229,6 +243,13 @@
             android:orientation="vertical"
             android:padding="16dp">
 
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/mamak_express"
+                android:scaleType="centerCrop"
+                android:contentDescription="Mamak Express" />
+
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -263,6 +284,13 @@
             android:background="#F5F5F5"
             android:orientation="vertical"
             android:padding="16dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:src="@drawable/teh_tarik_stop"
+                android:scaleType="centerCrop"
+                android:contentDescription="Teh Tarik Stop" />
 
             <TextView
                 android:layout_width="wrap_content"

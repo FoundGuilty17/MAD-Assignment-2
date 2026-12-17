@@ -19,6 +19,7 @@ public class RestaurantActivity extends AppCompatActivity {
 
     private DatabaseHelper databaseHelper;
     private TextView restaurantName;
+    private android.widget.ImageView restaurantImage;
     private EditText reviewInput;
     private Button submitReviewButton;
     private LinearLayout reviewsContainer;
@@ -34,6 +35,7 @@ public class RestaurantActivity extends AppCompatActivity {
         databaseHelper = new DatabaseHelper(this);
         reviewsContainer = findViewById(R.id.reviewsContainer);
         currentRestaurantName = getIntent().getStringExtra("RESTAURANT_NAME");
+        restaurantImage = findViewById(R.id.restaurantImage);
 
         Button saveShopButton = findViewById(R.id.saveShopButton);
 
@@ -61,6 +63,19 @@ public class RestaurantActivity extends AppCompatActivity {
 
         if (name != null) {
             restaurantName.setText(name);
+
+            if (name.equals("Nasi Lemak Corner")) {
+                restaurantImage.setImageResource(R.drawable.nasi_lemak_shop);
+
+            } else if (name.equals("Warung Siswa")) {
+                restaurantImage.setImageResource(R.drawable.warung_siswa);
+
+            } else if (name.equals("Mamak Express")) {
+                restaurantImage.setImageResource(R.drawable.mamak_express);
+
+            } else if (name.equals("Teh Tarik Stop")) {
+                restaurantImage.setImageResource(R.drawable.teh_tarik_stop);
+            }
 
             TextView meal1 = findViewById(R.id.meal1);
             TextView meal2 = findViewById(R.id.meal2);

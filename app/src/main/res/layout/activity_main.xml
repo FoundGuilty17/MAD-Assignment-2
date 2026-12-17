@@ -15,7 +15,32 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:padding="18dp">
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+
+                <ImageView
+                    android:layout_width="55dp"
+                    android:layout_height="55dp"
+                    android:src="@drawable/logo"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="DetectDines Logo" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:text="DetectDines"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#222222" />
+
+            </LinearLayout>
 
             <TextView
                 android:layout_width="wrap_content"
@@ -56,54 +81,6 @@
                 android:textSize="14sp"
                 android:textAllCaps="false" />
 
-            <HorizontalScrollView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="15dp"
-                android:scrollbars="none">
-
-                <LinearLayout
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal">
-
-                    <TextView
-                        android:id="@+id/chipAll"
-                        android:layout_width="wrap_content"
-                        android:layout_height="36dp"
-                        android:background="#333333"
-                        android:gravity="center"
-                        android:paddingHorizontal="17dp"
-                        android:text="Near Taylor's"
-                        android:textColor="#FFFFFF"
-                        android:textSize="12sp" />
-
-                    <TextView
-                        android:id="@+id/chipCheap"
-                        android:layout_width="wrap_content"
-                        android:layout_height="36dp"
-                        android:layout_marginStart="8dp"
-                        android:background="#EEEEEE"
-                        android:gravity="center"
-                        android:paddingHorizontal="17dp"
-                        android:text="Under RM10"
-                        android:textColor="#333333"
-                        android:textSize="12sp" />
-
-                    <TextView
-                        android:id="@+id/chipPopular"
-                        android:layout_width="wrap_content"
-                        android:layout_height="36dp"
-                        android:layout_marginStart="8dp"
-                        android:background="#EEEEEE"
-                        android:gravity="center"
-                        android:paddingHorizontal="17dp"
-                        android:text="Popular"
-                        android:textColor="#333333"
-                        android:textSize="12sp" />
-                </LinearLayout>
-            </HorizontalScrollView>
-
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -139,14 +116,12 @@
                 android:orientation="horizontal"
                 android:padding="10dp">
 
-                <TextView
+                <ImageView
                     android:layout_width="85dp"
                     android:layout_height="85dp"
-                    android:background="#DDDDDD"
-                    android:gravity="center"
-                    android:text="IMAGE"
-                    android:textColor="#888888"
-                    android:textSize="11sp" />
+                    android:src="@drawable/nasi_lemak_shop"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Nasi Lemak Corner" />
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -191,14 +166,12 @@
                 android:orientation="horizontal"
                 android:padding="10dp">
 
-                <TextView
+                <ImageView
                     android:layout_width="85dp"
                     android:layout_height="85dp"
-                    android:background="#DDDDDD"
-                    android:gravity="center"
-                    android:text="IMAGE"
-                    android:textColor="#888888"
-                    android:textSize="11sp" />
+                    android:src="@drawable/warung_siswa"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Warung Siswa" />
 
                 <LinearLayout
                     android:layout_width="0dp"

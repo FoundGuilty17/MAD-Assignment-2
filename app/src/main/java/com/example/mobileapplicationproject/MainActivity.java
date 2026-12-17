@@ -42,10 +42,6 @@ public class MainActivity extends AppCompatActivity {
         restaurantCard1 = findViewById(R.id.restaurantCard1);
         restaurantCard2 = findViewById(R.id.restaurantCard2);
 
-        chipAll = findViewById(R.id.chipAll);
-        chipCheap = findViewById(R.id.chipCheap);
-        chipPopular = findViewById(R.id.chipPopular);
-
         searchBar.addTextChangedListener(new android.text.TextWatcher() {
 
             @Override
@@ -76,12 +72,6 @@ public class MainActivity extends AppCompatActivity {
             public void afterTextChanged(android.text.Editable s) {
             }
         });
-
-        chipAll.setOnClickListener(v -> selectCategory(chipAll));
-
-        chipCheap.setOnClickListener(v -> selectCategory(chipCheap));
-
-        chipPopular.setOnClickListener(v -> selectCategory(chipPopular));
 
         restaurantCard1.setOnClickListener(v -> {
 

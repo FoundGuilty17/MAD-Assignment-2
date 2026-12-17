@@ -85,6 +85,16 @@ public class SavedActivity extends AppCompatActivity {
                     1
             ));
 
+            Button viewButton = new Button(this);
+            viewButton.setText("View");
+            viewButton.setTextSize(11);
+
+            viewButton.setOnClickListener(v -> {
+                Intent intent = new Intent(SavedActivity.this, RestaurantActivity.class);
+                intent.putExtra("RESTAURANT_NAME", shop);
+                startActivity(intent);
+            });
+
             Button removeButton = new Button(this);
             removeButton.setText("Remove");
             removeButton.setTextSize(11);
@@ -95,6 +105,7 @@ public class SavedActivity extends AppCompatActivity {
             });
 
             row.addView(shopName);
+            row.addView(viewButton);
             row.addView(removeButton);
 
             LinearLayout.LayoutParams params =

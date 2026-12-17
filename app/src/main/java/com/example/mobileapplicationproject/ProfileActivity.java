@@ -44,4 +44,34 @@ public class ProfileActivity extends AppCompatActivity {
                 Toast.makeText(this, "You're already on Profile!", Toast.LENGTH_SHORT).show()
         );
     }
+
+    @Override
+    protected void onStart() {
+        super.onStart();
+        android.util.Log.d("ProfileActivity", "onStart: Activity is visible");
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        android.util.Log.d("ProfileActivity", "onResume: Activity is active");
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        android.util.Log.d("ProfileActivity", "onPause: Activity is losing focus");
+    }
+
+    @Override
+    protected void onStop() {
+        super.onStop();
+        android.util.Log.d("ProfileActivity", "onStop: Activity is no longer visible");
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        android.util.Log.d("ProfileActivity", "onDestroy: Activity is being destroyed");
+    }
 }
